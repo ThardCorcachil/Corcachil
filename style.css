@@ -755,3 +755,225 @@ body.chapter4 .page-navigation a {
 body.chapter4 .page-navigation a:hover {
     color: #ffffff;
 }
+/* Chapter 5 - Middle East Desert Theme */
+
+body.chapter5 {
+    background-color: #C49A6C;
+
+    background-image:
+        radial-gradient(
+            ellipse at 82% 18%,
+            rgba(255, 230, 177, 0.65) 0%,
+            transparent 28%
+        ),
+        linear-gradient(
+            155deg,
+            transparent 0%,
+            transparent 54%,
+            rgba(120, 78, 49, 0.65) 54.3%,
+            rgba(120, 78, 49, 0.65) 64%,
+            transparent 64.3%
+        ),
+        linear-gradient(
+            200deg,
+            transparent 0%,
+            transparent 59%,
+            rgba(160, 111, 69, 0.8) 59.3%,
+            rgba(160, 111, 69, 0.8) 72%,
+            transparent 72.3%
+        ),
+        linear-gradient(
+            180deg,
+            #E6C99C 0%,
+            #D5AE7D 45%,
+            #B98B60 100%
+        );
+
+    background-attachment: fixed;
+    background-size: cover;
+    color: #F7EBDD;
+}
+
+/* Main Title */
+
+body.chapter5 h1 {
+    color: #F8E7C9;
+    text-shadow: 2px 3px 8px rgba(65, 40, 23, 0.55);
+}
+
+/* Navigation */
+
+body.chapter5 nav {
+    background: rgba(73, 48, 32, 0.92);
+    border: 1px solid rgba(238, 204, 157, 0.25);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+body.chapter5 nav a {
+    color: #EBD0A8;
+    transition: color 0.3s ease;
+}
+
+body.chapter5 nav a:hover {
+    color: #FFFFFF;
+}
+
+/* Story Container */
+
+body.chapter5 .story-page {
+    background: rgba(67, 45, 31, 0.91);
+    color: #F5E9D7;
+    border: 1px solid rgba(235, 198, 149, 0.3);
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 10px 35px rgba(54, 35, 22, 0.3);
+}
+
+/* Chapter Headings */
+
+body.chapter5 .story-page h2,
+body.chapter5 .story-page h3 {
+    color: #E8BD83;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Paragraphs */
+
+body.chapter5 .story-page p {
+    color: #F1E2CE;
+    line-height: 1.9;
+}
+
+/* Dialogue */
+
+body.chapter5 blockquote {
+    border-left: 4px solid #C28B55;
+    background: rgba(211, 171, 120, 0.12);
+    color: #F5E5D0;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+/* Page Navigation */
+
+body.chapter5 .page-navigation a {
+    color: #EBC895;
+}
+
+body.chapter5 .page-navigation a:hover {
+    color: #FFFFFF;
+}
+/* Corcachil Official Logo */
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 30px auto;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 60px;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+.corcachil-symbol {
+    position: relative;
+    width: 75px;
+    height: 105px;
+    flex-shrink: 0;
+}
+
+/* Main vertical line */
+.corcachil-symbol span {
+    position: absolute;
+    display: block;
+    background: currentColor;
+    border-radius: 2px;
+}
+
+.symbol-vertical {
+    width: 5px;
+    height: 98px;
+    left: 10px;
+    top: 3px;
+}
+
+/* Top horizontal line */
+.symbol-top {
+    width: 66px;
+    height: 5px;
+    left: 10px;
+    top: 3px;
+}
+
+/* Main diagonal line */
+.symbol-diagonal {
+    width: 116px;
+    height: 5px;
+    left: 10px;
+    top: 98px;
+    transform: rotate(-54.8deg);
+    transform-origin: left center;
+}
+
+/* Inner horizontal lines */
+.symbol-middle-one {
+    width: 64px;
+    height: 4px;
+    left: 10px;
+    top: 27px;
+}
+
+.symbol-middle-two {
+    width: 57px;
+    height: 4px;
+    left: 10px;
+    top: 39px;
+}
+
+/* Upper left extension */
+.symbol-top-hook {
+    width: 21px;
+    height: 5px;
+    left: -5px;
+    top: 13px;
+    transform: rotate(-55deg);
+}
+
+/* Lower left extension */
+.symbol-bottom-hook {
+    width: 24px;
+    height: 5px;
+    left: -5px;
+    top: 85px;
+    transform: rotate(60deg);
+}
+
+/* Mobile size */
+@media (max-width: 600px) {
+    .brand {
+        gap: 12px;
+    }
+
+    .brand h1 {
+        font-size: 42px;
+    }
+
+    .corcachil-symbol {
+        transform: scale(0.8);
+        transform-origin: center;
+        margin: -10px;
+    }
+}
+body.chapter5 .brand h1 {
+    color: #493021;
+}
+
+body.chapter5 .corcachil-symbol {
+    color: #493021;
+}
